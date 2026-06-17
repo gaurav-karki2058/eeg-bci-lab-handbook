@@ -1,0 +1,25 @@
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+env/
+ENV/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Data artifacts
+datasets/raw/
+datasets/interim/
+datasets/processed/
+*.edf
+*.bdf
+*.gdf
+*.set
+*.fdt
+*.vhdr
+*.vmrk
+

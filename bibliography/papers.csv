@@ -1,0 +1,9 @@
+id,title,year,topic,level,read_priority,why_read,what_to_extract,linked_notebook,status
+farwell_donchin_1988,"Farwell & Donchin 1988 P300 speller",1988,P300,beginner,high,"Classic starter paper for P300 spelling context.","Task design, response timing, and evaluation framing.","",to-read
+nakanishi_2018_trca,"Nakanishi et al. 2018 TRCA for SSVEP",2018,SSVEP/intermediate,intermediate,high,"Starter reference for TRCA-based SSVEP decoding.","Pipeline outline, assumptions, and reported gains.","02_synthetic_ssvep_fft.ipynb",to-read
+chen_2015_high_speed,"Chen et al. 2015 high-speed noninvasive BCI spelling",2015,SSVEP,intermediate,high,"Useful anchor for high-speed spelling benchmarks.","Stimulus design, decoding setup, and ITR reporting.","02_synthetic_ssvep_fft.ipynb",to-read
+xu_2020_hybrid,"Xu et al. 2020 hybrid P300+SSVEP BCI",2020,hybrid BCI,advanced,medium,"Starter pointer for hybrid paradigm tradeoffs.","How hybrid evidence is combined and what improves in practice.","",to-read
+eegnet,"EEGNet",2018,deep learning,advanced,medium,"Compact starter reference for EEG deep-learning baselines.","Architecture choices, inputs, and benchmark framing.","",to-read
+moabb,"MOABB",2021,benchmarking,intermediate,medium,"Starter reference for reproducible BCI benchmarking.","Dataset coverage, evaluation protocol, and baseline comparison.","",to-read
+pyriemann,"pyRiemann",2023,riemannian methods,advanced,medium,"Starter reference for geometry-based EEG pipelines.","What abstractions it offers and where they fit in the roadmap.","",to-read
+

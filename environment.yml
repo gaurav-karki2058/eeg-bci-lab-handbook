@@ -1,0 +1,11 @@
+name: eeg-bci-lab-handbook
+dependencies:
+  - python
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - jupyter
+  - ipykernel
+  - pytest
+
